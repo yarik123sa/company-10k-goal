@@ -1,0 +1,14 @@
+User-agent: *
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: FirecrawlAgent
+User-agent: GPTBot
+User-agent: CCBot
+User-agent: Google-Extended
+User-agent: AndiBot
+User-agent: ExaBot
+User-agent: PhindBot
+User-agent: YouBot
+Allow: /
+Sitemap: https://brights.io/sitemap.xml
